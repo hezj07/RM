@@ -1,1 +1,1 @@
-print("hello world")
+print("hello hotpot2027!")
